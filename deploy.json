@@ -1,0 +1,11 @@
+{
+  "term": "new out(`rho:io:stdout`) in { out!(\"Hello F1R3FLY from Fedora!\") }",
+  "timestamp": 1708617943958,
+  "phloPrice": 1,
+  "phloLimit": 1000000,
+  "shardId": "root",
+  "validAfterBlockNumber": 0,
+  "sigAlgorithm": "secp256k1",
+  "deployer": "BEWMkOFj3LFDt+NYsWCnlKbrhTAVGKf0aqXG+VFBiPh2gJ+9VgfR0zj5BW2p4HAmxrXp/1bQV3l/xMiz8vi+drM=",
+  "sig": "MEUCIQDJhTIyyUpg6FR4VpAUuZSxMX4eyMuuLYV8A5mRvSo4NwIgVncYO4rMvY1Fc3HKGy87unp2DKpa5gsiuLtGUi9SCco="
+}

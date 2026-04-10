@@ -1,0 +1,3 @@
+new stdout(`rho:io:stdout`) in {
+    stdout!("Hello, World! capture run 2026-04-09")
+}
