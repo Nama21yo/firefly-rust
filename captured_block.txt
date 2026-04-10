@@ -1,0 +1,2189 @@
+
+captured_at_unix_ms: 1775742899954
+source: local_propose
+block_format_type: BlockMessage
+block_hash_hex: d956422e62f40b6203ea53bb99728f868e1ae1797d452e023c2eeeb8209288b2
+block_pretty: #529 (d956422e62...)
+block_payload_debug: BlockMessage {
+    block_hash: b"\xd9VB.b\xf4\x0bb\x03\xeaS\xbb\x99r\x8f\x86\x8e\x1a\xe1y}E.\x02<.\xee\xb8 \x92\x88\xb2",
+    header: Header {
+        parents_hash_list: [
+            b"\x8a\0\x04\xdc\x99\xc6\x9c\x80ME\x08\x82\xa7\x1bK)d\xde>@1\x96\x8eX\x02\x91\x9b\xd8\x8a\xdd\0\xc7",
+        ],
+        timestamp: 1775742899552,
+        version: 1,
+        extra_bytes: b"",
+    },
+    body: Body {
+        state: F1r3flyState {
+            pre_state_hash: b"\x81SY\x9d\x8b\xdf\xe6.\x07\xce\xd9\xff\xa2 M\x7fM\xe4\xaa\x05\xad\xb4sS\x040\xaa?S\x92n\xd5",
+            post_state_hash: b"\x81SY\x9d\x8b\xdf\xe6.\x07\xce\xd9\xff\xa2 M\x7fM\xe4\xaa\x05\xad\xb4sS\x040\xaa?S\x92n\xd5",
+            bonds: [
+                Bond {
+                    validator: b"\x04\xff\xc0\x16W\x9ah\x05\re]U\xdfN\t\xf0F\x05\x16EC\xe2W\xc8\xe6\xdf\x106\x1e`h\xa53e\x88\xe9\xb3U\xea\x85\x9cZ\xb4(Z^\xf0\xef\xdfb\xbc(\xb8\x03 \xce\x99\xe2k\xb1`{:\xd9=",
+                    stake: 1000,
+                },
+            ],
+            block_number: 529,
+        },
+        deploys: [],
+        rejected_deploys: [],
+        system_deploys: [
+            Succeeded {
+                event_list: [
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"Q\x99\xf3\x80\x9b\xc2\0\xd9WH\x8a\x87R\xe9\xeb\x1e:\xc9o0k\xda\x96\xc6\x85\xef/\x90\xc8SR\xdd",
+                                ],
+                                hash: b"\x05\xee\x9c\0\x9a\xf53T\x0f\xb8\xe9\x8dT\xf0N\xf7r\xed\xf4\x06\xf4\xf8\t\xda\xddE/\xd0\x83\xc0N\xc4",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"Q\x99\xf3\x80\x9b\xc2\0\xd9WH\x8a\x87R\xe9\xeb\x1e:\xc9o0k\xda\x96\xc6\x85\xef/\x90\xc8SR\xdd",
+                                    hash: b"B\xcb\xaaa\x85\x113PY\xd3dp\xb1\xaa:\x7f\x9b\xad\xaax\x10\x9e2\x9fb\x87\xcd\x9e\x93\xdf\xa6\xd6",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"Q\x99\xf3\x80\x9b\xc2\0\xd9WH\x8a\x87R\xe9\xeb\x1e:\xc9o0k\xda\x96\xc6\x85\xef/\x90\xc8SR\xdd",
+                            ],
+                            hash: b"\x05\xee\x9c\0\x9a\xf53T\x0f\xb8\xe9\x8dT\xf0N\xf7r\xed\xf4\x06\xf4\xf8\t\xda\xddE/\xd0\x83\xc0N\xc4",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"Q\x99\xf3\x80\x9b\xc2\0\xd9WH\x8a\x87R\xe9\xeb\x1e:\xc9o0k\xda\x96\xc6\x85\xef/\x90\xc8SR\xdd",
+                            hash: b"B\xcb\xaaa\x85\x113PY\xd3dp\xb1\xaa:\x7f\x9b\xad\xaax\x10\x9e2\x9fb\x87\xcd\x9e\x93\xdf\xa6\xd6",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x84\x85B\x9a?\xaa\xcd\xc3\\D\xea\xb6\xd2\x1e\xfd\xe0\xfbe\x99\xe9E\xdc\x13\xb6\x04\x84|F>\x92Z\xa4",
+                                ],
+                                hash: b"H\x8448\xa3\x16NN\xc2_;\xf5\xfbJm\xba\xb5\xd3\xbf\xa1\x94\x8f\x8f,\xc9C\t\x8c\n\x10\x98\xc0",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x84\x85B\x9a?\xaa\xcd\xc3\\D\xea\xb6\xd2\x1e\xfd\xe0\xfbe\x99\xe9E\xdc\x13\xb6\x04\x84|F>\x92Z\xa4",
+                                    hash: b"\xa8a2&\x02\x8d\xb42\x10\x0e\xc9\xd5%j\x8e\xe2\x98\x1e\xaf\xfdv4\xd4\x8cd\xb7\x83\xc4\xe2\x1b\x10\xe9",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\x84\x85B\x9a?\xaa\xcd\xc3\\D\xea\xb6\xd2\x1e\xfd\xe0\xfbe\x99\xe9E\xdc\x13\xb6\x04\x84|F>\x92Z\xa4",
+                            ],
+                            hash: b"H\x8448\xa3\x16NN\xc2_;\xf5\xfbJm\xba\xb5\xd3\xbf\xa1\x94\x8f\x8f,\xc9C\t\x8c\n\x10\x98\xc0",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x84\x85B\x9a?\xaa\xcd\xc3\\D\xea\xb6\xd2\x1e\xfd\xe0\xfbe\x99\xe9E\xdc\x13\xb6\x04\x84|F>\x92Z\xa4",
+                            hash: b"\xa8a2&\x02\x8d\xb42\x10\x0e\xc9\xd5%j\x8e\xe2\x98\x1e\xaf\xfdv4\xd4\x8cd\xb7\x83\xc4\xe2\x1b\x10\xe9",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xf7\xd9\x9f\x92Y\xba\x14\x1d\x88\xce\xb9\xed\xee\xa9P\xe8\x82J\x11.\xbe\x10\x14Od\xdd\xe1\xde\xd7\x89\x9e\t",
+                                ],
+                                hash: b")\xd3j4Z\xef\x86\xd1L@n\t\x9a\\\xfb\xebo\xce\x94\x12\xfd2x(\x8b\xac\xba@3\xbe6\x02",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xf7\xd9\x9f\x92Y\xba\x14\x1d\x88\xce\xb9\xed\xee\xa9P\xe8\x82J\x11.\xbe\x10\x14Od\xdd\xe1\xde\xd7\x89\x9e\t",
+                                    hash: b"\xcb5\xe2\xec\x07{\x99u\xb0\x8f\xddf\xe4\xf6\"\x06V\xcd\xea\x16\xb5\xda\xc0P\x17;\xe0\xcbI,\xcb\xf8",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xf7\xd9\x9f\x92Y\xba\x14\x1d\x88\xce\xb9\xed\xee\xa9P\xe8\x82J\x11.\xbe\x10\x14Od\xdd\xe1\xde\xd7\x89\x9e\t",
+                            hash: b"\xcb5\xe2\xec\x07{\x99u\xb0\x8f\xddf\xe4\xf6\"\x06V\xcd\xea\x16\xb5\xda\xc0P\x17;\xe0\xcbI,\xcb\xf8",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"|{\xee\xca\xa76/\xb6\x04o\xd8 \xcet\xabl\x0c\xdd\x0e\xe4i\xf6\xa3\x01YT\x87\xfd\xdc\xb2\xd0\xeb",
+                                ],
+                                hash: b"G\xc03\x18\xe9s6\xf7d\xcc0t\x9fZ\xf8\xb7\x1f\xb53\xa5v\xda\xe9\xba\xb8j\x9a\xcd}N\x9dN",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"|{\xee\xca\xa76/\xb6\x04o\xd8 \xcet\xabl\x0c\xdd\x0e\xe4i\xf6\xa3\x01YT\x87\xfd\xdc\xb2\xd0\xeb",
+                                    hash: b"=]L\xdbh\x04\xc2\xa5{\x9e\\;\x88)c|\x02\xda\x86Wt\xe8\xcbd~GAG\xba\xb2\xf4\xea",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"|{\xee\xca\xa76/\xb6\x04o\xd8 \xcet\xabl\x0c\xdd\x0e\xe4i\xf6\xa3\x01YT\x87\xfd\xdc\xb2\xd0\xeb",
+                            ],
+                            hash: b"G\xc03\x18\xe9s6\xf7d\xcc0t\x9fZ\xf8\xb7\x1f\xb53\xa5v\xda\xe9\xba\xb8j\x9a\xcd}N\x9dN",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"|{\xee\xca\xa76/\xb6\x04o\xd8 \xcet\xabl\x0c\xdd\x0e\xe4i\xf6\xa3\x01YT\x87\xfd\xdc\xb2\xd0\xeb",
+                            hash: b"=]L\xdbh\x04\xc2\xa5{\x9e\\;\x88)c|\x02\xda\x86Wt\xe8\xcbd~GAG\xba\xb2\xf4\xea",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"D\x03\xa8.>&\xbe\x17\xb2\x93B\x1d,\x11\x8fvb\xaer\xfeUV*\xe9I\x1b\xf7\xcb:bk\x14",
+                                ],
+                                hash: b"\xf4(\xce\xd9\xb9\xf0\xa4\x87m\xee.\xcb\xc4=S\xbd\xaf\x0b\x03\x92\x8d\x08o_\xf4$H\xbfL\x19\xa8-",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"D\x03\xa8.>&\xbe\x17\xb2\x93B\x1d,\x11\x8fvb\xaer\xfeUV*\xe9I\x1b\xf7\xcb:bk\x14",
+                                    hash: b"\x81\x9e`\xe9\x1f\x9e\xc8X1\xe4\xae'\xea;t\x83\x08T\xefa\x83\xf2\x83\xbe\xd9\x81_8\x8c\xd5\x1c\xed",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"D\x03\xa8.>&\xbe\x17\xb2\x93B\x1d,\x11\x8fvb\xaer\xfeUV*\xe9I\x1b\xf7\xcb:bk\x14",
+                            hash: b"\x81\x9e`\xe9\x1f\x9e\xc8X1\xe4\xae'\xea;t\x83\x08T\xefa\x83\xf2\x83\xbe\xd9\x81_8\x8c\xd5\x1c\xed",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b". \x9a]\xd9_\x1e\xef#i\xb3\x0f\xb8\xe5}f\xd2W\xceU\xa3\xa9\xb1\x94\x1a\x9b\xa2\x05\x92\x98\xe3Y",
+                                ],
+                                hash: b"?\xe9\x8b\x92\x83\xe5\xa1\x030\xa7\xcc\xdc\x0e\xd1]\xe0d\xe1)\xe0Lx\x10\xe4\xe1\x0c\xda1\x92\xf6\xddk",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b". \x9a]\xd9_\x1e\xef#i\xb3\x0f\xb8\xe5}f\xd2W\xceU\xa3\xa9\xb1\x94\x1a\x9b\xa2\x05\x92\x98\xe3Y",
+                                    hash: b"\xaa,2S^\xc4+h\xa6\xd2\xc4\xaf\x14\0\x01\x13\xb5@2w\xd3\x84\xd9`2^\x97\x10\xa6\xbc\xef\xaa",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b". \x9a]\xd9_\x1e\xef#i\xb3\x0f\xb8\xe5}f\xd2W\xceU\xa3\xa9\xb1\x94\x1a\x9b\xa2\x05\x92\x98\xe3Y",
+                            hash: b"\xaa,2S^\xc4+h\xa6\xd2\xc4\xaf\x14\0\x01\x13\xb5@2w\xd3\x84\xd9`2^\x97\x10\xa6\xbc\xef\xaa",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"Q\x99\xf3\x80\x9b\xc2\0\xd9WH\x8a\x87R\xe9\xeb\x1e:\xc9o0k\xda\x96\xc6\x85\xef/\x90\xc8SR\xdd",
+                                ],
+                                hash: b"B\x89}\xb9\x08\x1a\x1d\xa7\xa1\xc8\xf6\x84M\xd0Y\xd4,6\x02WZ\xbb\xbe-\x13\xb9T\xc4)\xb9\xd9\x8d",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"Q\x99\xf3\x80\x9b\xc2\0\xd9WH\x8a\x87R\xe9\xeb\x1e:\xc9o0k\xda\x96\xc6\x85\xef/\x90\xc8SR\xdd",
+                                    hash: b"v\xb7wX\xe1\x1f\x15\xeb\x8a\xfd5D\xcb'8\x80\x9f\xed\"\xef\xf4\x88\x10\xa6\xce\xc5\x80\xc9\xb0<\x98\xcb",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"Q\x99\xf3\x80\x9b\xc2\0\xd9WH\x8a\x87R\xe9\xeb\x1e:\xc9o0k\xda\x96\xc6\x85\xef/\x90\xc8SR\xdd",
+                            ],
+                            hash: b"B\x89}\xb9\x08\x1a\x1d\xa7\xa1\xc8\xf6\x84M\xd0Y\xd4,6\x02WZ\xbb\xbe-\x13\xb9T\xc4)\xb9\xd9\x8d",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xb8Z^B@\xff\xf8(\x13\x86 \xb54u\xec\xb8\xe4K\xf8KN\x9dP\x9f\xc6P\xaf\xe1;\x0b\x91\x16",
+                            hash: b"8\xc2\x89,\xac\xf0\xd4\\Qf\xa7?\x1d\xbc^zl^-\x81\t\x9f3N\xda\xddS\xc5\xb7hV\xbe",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"Q\x99\xf3\x80\x9b\xc2\0\xd9WH\x8a\x87R\xe9\xeb\x1e:\xc9o0k\xda\x96\xc6\x85\xef/\x90\xc8SR\xdd",
+                            hash: b"v\xb7wX\xe1\x1f\x15\xeb\x8a\xfd5D\xcb'8\x80\x9f\xed\"\xef\xf4\x88\x10\xa6\xce\xc5\x80\xc9\xb0<\x98\xcb",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xb2\x87g\x1an:\x01\x8d\x8fZ8_\xc4w\xa9\x04\xa3\xb1i\xd1t\xbevN\x8c\"\x92\r\xda\xff\xb1\xc4",
+                                ],
+                                hash: b"b=k[_d4\x7fcr\xf8\xed\x12p};wy\xd3\"'\xc9\xa7\xcf0\xff\xe0\xc3\x90\x1c\xc9\x83",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xb2\x87g\x1an:\x01\x8d\x8fZ8_\xc4w\xa9\x04\xa3\xb1i\xd1t\xbevN\x8c\"\x92\r\xda\xff\xb1\xc4",
+                                    hash: b"g\xfbK\x98\xe5o\t`]\x1d%H \x8c=\xc7\xdf\xfc\xd7\xeb\xa7\xd7Udf\xa1O\xb5\xce\xd01>",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\xb2\x87g\x1an:\x01\x8d\x8fZ8_\xc4w\xa9\x04\xa3\xb1i\xd1t\xbevN\x8c\"\x92\r\xda\xff\xb1\xc4",
+                            ],
+                            hash: b"b=k[_d4\x7fcr\xf8\xed\x12p};wy\xd3\"'\xc9\xa7\xcf0\xff\xe0\xc3\x90\x1c\xc9\x83",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"1\xbb-\x8cy*F\x1a\xb4\x8b\xbe\xb8\xd1\x9b\x8a\x9e^\xe53\x1c\xd8\xcfH\xa4)#X=kcD\x88",
+                            hash: b"\xd4\xfd\xa7\x1a\xbe\x0f\xee\r\xc0>\xa8\x8c\x1c\xc2\x06\x1a\x06\xa7\xf2\xed\xb8\xb3\x83\xe5j78+|AL=",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xb2\x87g\x1an:\x01\x8d\x8fZ8_\xc4w\xa9\x04\xa3\xb1i\xd1t\xbevN\x8c\"\x92\r\xda\xff\xb1\xc4",
+                            hash: b"g\xfbK\x98\xe5o\t`]\x1d%H \x8c=\xc7\xdf\xfc\xd7\xeb\xa7\xd7Udf\xa1O\xb5\xce\xd01>",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"1\xbb-\x8cy*F\x1a\xb4\x8b\xbe\xb8\xd1\x9b\x8a\x9e^\xe53\x1c\xd8\xcfH\xa4)#X=kcD\x88",
+                                ],
+                                hash: b"\x90\xdaq\x02\xbb\x88\xee\xb3\xdfnD6>SM|\x9e\x7f\xc1\xb6\xe28\x16o6\x0b\xafE\xac34\xc8",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"1\xbb-\x8cy*F\x1a\xb4\x8b\xbe\xb8\xd1\x9b\x8a\x9e^\xe53\x1c\xd8\xcfH\xa4)#X=kcD\x88",
+                                    hash: b"\xd4\xfd\xa7\x1a\xbe\x0f\xee\r\xc0>\xa8\x8c\x1c\xc2\x06\x1a\x06\xa7\xf2\xed\xb8\xb3\x83\xe5j78+|AL=",
+                                    persistent: false,
+                                    times_repeated: 0,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [
+                                Peek {
+                                    channel_index: 0,
+                                },
+                            ],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"1\xbb-\x8cy*F\x1a\xb4\x8b\xbe\xb8\xd1\x9b\x8a\x9e^\xe53\x1c\xd8\xcfH\xa4)#X=kcD\x88",
+                            ],
+                            hash: b"\x90\xdaq\x02\xbb\x88\xee\xb3\xdfnD6>SM|\x9e\x7f\xc1\xb6\xe28\x16o6\x0b\xafE\xac34\xc8",
+                            persistent: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                ],
+                                hash: b"\xf6\xa7\x01=~\x113[o\x19.\xb78\xf7a\xa5n\xea\xdd\x95\xb3\x9a\x81\xe8\xa5\xec\"y\x15\xf2#\xeb",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                    hash: b"\xef\xec\x05\x8cS\x12\x8e\x8f\xff6\x12\x85\xb2c\xbe\xbf\xc9uL\x94\x8f\xf7m'\xbb\x86\xc6W\x1b\xcf\x07\xd2",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                            hash: b"\xef\xec\x05\x8cS\x12\x8e\x8f\xff6\x12\x85\xb2c\xbe\xbf\xc9uL\x94\x8f\xf7m'\xbb\x86\xc6W\x1b\xcf\x07\xd2",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                ],
+                                hash: b"\xd1\x1f?\xed\xab\xd5\"\xbcP\xe5\xbeN\xa0\xaa%\x01\xba7\xfa\x1f\x92\xcfb\x0e=D\xd3t\xf8\xeb\xfa ",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                    hash: b"\xb4\x11\x1d$q\xb4z\xf4\x96hU\xb6\x9c\xd3y\xff\x99E\x8d%\xa8s\xe9\xfb\x1cUH\x84\xcc\xd8NJ",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                            hash: b"\xb4\x11\x1d$q\xb4z\xf4\x96hU\xb6\x9c\xd3y\xff\x99E\x8d%\xa8s\xe9\xfb\x1cUH\x84\xcc\xd8NJ",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"b\xf5\xb1\x9d\xab/\xd3A;\x9a\xd9K\xba\x8e\nm\xc9O\xbe<\x9c\xfd\xf4\xaa\x9a\xc6r\x08/\xb1\x88\xae",
+                                ],
+                                hash: b"\x17M`2,\xaf+ l\xff\xd4\xc3\t\xc5\xb0\x8d\x94T\xc7/\x93\x9d\x1fK*:\xf7\x88\xb5\x1c\xf8[",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"b\xf5\xb1\x9d\xab/\xd3A;\x9a\xd9K\xba\x8e\nm\xc9O\xbe<\x9c\xfd\xf4\xaa\x9a\xc6r\x08/\xb1\x88\xae",
+                                    hash: b"AIa\x9c$\xc3\xba7\xc6\xfc\xfbbU\x87k\x183\xe020\xb5\x9a\xf8\xd78\t;&@\xc5\xb8N",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"b\xf5\xb1\x9d\xab/\xd3A;\x9a\xd9K\xba\x8e\nm\xc9O\xbe<\x9c\xfd\xf4\xaa\x9a\xc6r\x08/\xb1\x88\xae",
+                            ],
+                            hash: b"\x17M`2,\xaf+ l\xff\xd4\xc3\t\xc5\xb0\x8d\x94T\xc7/\x93\x9d\x1fK*:\xf7\x88\xb5\x1c\xf8[",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x8b\x9a\x86X\xec\x07\xd1\xa3\xa0\r\xfczn\x9f\xb7\x9br\xb5bM\xfb\xa2'z\xd1\x184%6Q\x8fJ",
+                            hash: b"r\xb6\x8b\xf0\x9f\"\x1e\xa4\xc9\xdcD\xfb\xfe*\x1b\xc7\x8b\x1f\xe9\x90<\x1c$\xae\x07\xc7\x0c\x83\x14rg\x17",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"b\xf5\xb1\x9d\xab/\xd3A;\x9a\xd9K\xba\x8e\nm\xc9O\xbe<\x9c\xfd\xf4\xaa\x9a\xc6r\x08/\xb1\x88\xae",
+                            hash: b"AIa\x9c$\xc3\xba7\xc6\xfc\xfbbU\x87k\x183\xe020\xb5\x9a\xf8\xd78\t;&@\xc5\xb8N",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x8b\x9a\x86X\xec\x07\xd1\xa3\xa0\r\xfczn\x9f\xb7\x9br\xb5bM\xfb\xa2'z\xd1\x184%6Q\x8fJ",
+                                ],
+                                hash: b"\xa5\xac\xef)wBW\xe6@\xbb\x07\r\x01^X\x80Sa\x8d\x94=\xd1\x94\xaa\xac\xd9u\xdd\x9c\x8ek;",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x8b\x9a\x86X\xec\x07\xd1\xa3\xa0\r\xfczn\x9f\xb7\x9br\xb5bM\xfb\xa2'z\xd1\x184%6Q\x8fJ",
+                                    hash: b"r\xb6\x8b\xf0\x9f\"\x1e\xa4\xc9\xdcD\xfb\xfe*\x1b\xc7\x8b\x1f\xe9\x90<\x1c$\xae\x07\xc7\x0c\x83\x14rg\x17",
+                                    persistent: false,
+                                    times_repeated: 0,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [
+                                Peek {
+                                    channel_index: 0,
+                                },
+                            ],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\x8b\x9a\x86X\xec\x07\xd1\xa3\xa0\r\xfczn\x9f\xb7\x9br\xb5bM\xfb\xa2'z\xd1\x184%6Q\x8fJ",
+                            ],
+                            hash: b"\xa5\xac\xef)wBW\xe6@\xbb\x07\r\x01^X\x80Sa\x8d\x94=\xd1\x94\xaa\xac\xd9u\xdd\x9c\x8ek;",
+                            persistent: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                ],
+                                hash: b"\xf6\xa7\x01=~\x113[o\x19.\xb78\xf7a\xa5n\xea\xdd\x95\xb3\x9a\x81\xe8\xa5\xec\"y\x15\xf2#\xeb",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                    hash: b"\xa0\x86\x18$\x812\xce\x0c\xdf\"\xf1n0U\xccR\xd5\xa4\xdf\xabb75\x87\xf6\x8eQ;w>n\xd3",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                            hash: b"\xa0\x86\x18$\x812\xce\x0c\xdf\"\xf1n0U\xccR\xd5\xa4\xdf\xabb75\x87\xf6\x8eQ;w>n\xd3",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                ],
+                                hash: b"\xd1\x1f?\xed\xab\xd5\"\xbcP\xe5\xbeN\xa0\xaa%\x01\xba7\xfa\x1f\x92\xcfb\x0e=D\xd3t\xf8\xeb\xfa ",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                    hash: b"\x84\xa7\x8f\xc0K2\x02\xf5S,\xd1|\x85\x1e\xf0\x99\"\xc9~\xd5\xd8 \xb0\xd3z\x884\x1a\x11\xc4\x0eL",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                            hash: b"\x84\xa7\x8f\xc0K2\x02\xf5S,\xd1|\x85\x1e\xf0\x99\"\xc9~\xd5\xd8 \xb0\xd3z\x884\x1a\x11\xc4\x0eL",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x9ao\xe3\xd7\xd7\x94T!\xe2\x9ctn\x1eo\xf8\x14t\x1e]\xda\xd4\xb6\xe7 d\xcc\x1a\x1c\x08\xdb\x12\0",
+                                ],
+                                hash: b"\xf7\x9c\xfeX\x98\xd8\xb90f\x0b\xbd\0,\x04\\.\xd4\xa7\xbd^\xe9\x87VP\x8d\xaeN<\x80\xd7\xa8X",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x9ao\xe3\xd7\xd7\x94T!\xe2\x9ctn\x1eo\xf8\x14t\x1e]\xda\xd4\xb6\xe7 d\xcc\x1a\x1c\x08\xdb\x12\0",
+                                    hash: b"\xe8_\x8a\xe58\xa7\x8b\xeb\xd3C\xc7y\x97\xd3X\xd0\xc6|\xc3\x06\xd6\xe0\xca\xd7o\xb8\x92\x03\x96\x91\xa9=",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\x9ao\xe3\xd7\xd7\x94T!\xe2\x9ctn\x1eo\xf8\x14t\x1e]\xda\xd4\xb6\xe7 d\xcc\x1a\x1c\x08\xdb\x12\0",
+                            ],
+                            hash: b"\xf7\x9c\xfeX\x98\xd8\xb90f\x0b\xbd\0,\x04\\.\xd4\xa7\xbd^\xe9\x87VP\x8d\xaeN<\x80\xd7\xa8X",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x8dZ\xe3t\x08L\x92\xa2\xa2_~\xa6\xad\xf9$\x15\xd44t\x94\xf4S\xe1\x0bdF\x80\xf0mc\xee ",
+                            hash: b"\x9d\xd2\xfb\xe5\xe707yn]z\x8a\xc5\xe9OQ4\xe5\r\xf6\xab\xad\x06\xa9\xc2\xf4\xf9\xe7\xdf\xbf\xc8\xbe",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x9ao\xe3\xd7\xd7\x94T!\xe2\x9ctn\x1eo\xf8\x14t\x1e]\xda\xd4\xb6\xe7 d\xcc\x1a\x1c\x08\xdb\x12\0",
+                            hash: b"\xe8_\x8a\xe58\xa7\x8b\xeb\xd3C\xc7y\x97\xd3X\xd0\xc6|\xc3\x06\xd6\xe0\xca\xd7o\xb8\x92\x03\x96\x91\xa9=",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x8dZ\xe3t\x08L\x92\xa2\xa2_~\xa6\xad\xf9$\x15\xd44t\x94\xf4S\xe1\x0bdF\x80\xf0mc\xee ",
+                                ],
+                                hash: b"\x14#\xbe\xf9\xcf\xdb\xe3_\xe7\x03\xa1\xfct\xd2\"\xc9\xee\n\xac\xb6\xec\xf9\xf1\xfb\xe8q3v:\xca\xb5S",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x8dZ\xe3t\x08L\x92\xa2\xa2_~\xa6\xad\xf9$\x15\xd44t\x94\xf4S\xe1\x0bdF\x80\xf0mc\xee ",
+                                    hash: b"\x9d\xd2\xfb\xe5\xe707yn]z\x8a\xc5\xe9OQ4\xe5\r\xf6\xab\xad\x06\xa9\xc2\xf4\xf9\xe7\xdf\xbf\xc8\xbe",
+                                    persistent: false,
+                                    times_repeated: 0,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [
+                                Peek {
+                                    channel_index: 0,
+                                },
+                            ],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\x8dZ\xe3t\x08L\x92\xa2\xa2_~\xa6\xad\xf9$\x15\xd44t\x94\xf4S\xe1\x0bdF\x80\xf0mc\xee ",
+                            ],
+                            hash: b"\x14#\xbe\xf9\xcf\xdb\xe3_\xe7\x03\xa1\xfct\xd2\"\xc9\xee\n\xac\xb6\xec\xf9\xf1\xfb\xe8q3v:\xca\xb5S",
+                            persistent: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                ],
+                                hash: b"\xf6\xa7\x01=~\x113[o\x19.\xb78\xf7a\xa5n\xea\xdd\x95\xb3\x9a\x81\xe8\xa5\xec\"y\x15\xf2#\xeb",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                    hash: b"\xcd\x7f:\xcf\xb4\x8b7\x8e=y\xe3\x8cf\xaa\x7f\0\xbd\xfc)\x08\x12\x1d\x02\xd4\t\xab<.F\"\xfa\xa5",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                            hash: b"\xcd\x7f:\xcf\xb4\x8b7\x8e=y\xe3\x8cf\xaa\x7f\0\xbd\xfc)\x08\x12\x1d\x02\xd4\t\xab<.F\"\xfa\xa5",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                ],
+                                hash: b"\xd1\x1f?\xed\xab\xd5\"\xbcP\xe5\xbeN\xa0\xaa%\x01\xba7\xfa\x1f\x92\xcfb\x0e=D\xd3t\xf8\xeb\xfa ",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                    hash: b"\xac,\x1c\xbf\xff\xfeB\x03\"W/\x05\xce\x17b\xc8\x90#\xeb\xdb\xba\xc5\xee\xfd\xe2T\x10WO\x17\xc3\xcf",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                            hash: b"\xac,\x1c\xbf\xff\xfeB\x03\"W/\x05\xce\x17b\xc8\x90#\xeb\xdb\xba\xc5\xee\xfd\xe2T\x10WO\x17\xc3\xcf",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xb1\xb9x\xa4DvO\xccJc\xce_\xf0I\xe86\xe2b\xbf\xa1m\xd7\xa0O\x0b\xb7\xd6\xa0\xd2vm\xcd",
+                                ],
+                                hash: b"4\xa8<\x16>3\n\x98C\x1f|(\x1f\x08iU\xd7\xdf\xa6\"D\xb5s\x05\"\xa8\x9b\x9b\xeb\xbf@n",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xb1\xb9x\xa4DvO\xccJc\xce_\xf0I\xe86\xe2b\xbf\xa1m\xd7\xa0O\x0b\xb7\xd6\xa0\xd2vm\xcd",
+                                    hash: b"W\xfd\x90\xd1\xa2/\xac\xa3\xe3\x1f\xfc\xf1\xc4\xe8\x0f\xa7\xa7\xd8\xb2Q\x1fI\xc4s\xf2\xc3\x0c\xd5w\xa15\x1c",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\xb1\xb9x\xa4DvO\xccJc\xce_\xf0I\xe86\xe2b\xbf\xa1m\xd7\xa0O\x0b\xb7\xd6\xa0\xd2vm\xcd",
+                            ],
+                            hash: b"4\xa8<\x16>3\n\x98C\x1f|(\x1f\x08iU\xd7\xdf\xa6\"D\xb5s\x05\"\xa8\x9b\x9b\xeb\xbf@n",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b":\xa2<\xc1\xe2\x12\xabs&\xed1!\xf3\xae\xc7{\x01~\x10\xc4\x0f\xf3\x92\\\x8a\x02\xba\x0c\xc1a\xf4\x85",
+                            hash: b"k\xb6t\xbd8\xa3c\xae\xff\xee\x96`q\xa5s\x96\x8d\xa2$S\x88\x81l\x11\xb6\xc8\xa6X\xc6\xc9D\xec",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xb1\xb9x\xa4DvO\xccJc\xce_\xf0I\xe86\xe2b\xbf\xa1m\xd7\xa0O\x0b\xb7\xd6\xa0\xd2vm\xcd",
+                            hash: b"W\xfd\x90\xd1\xa2/\xac\xa3\xe3\x1f\xfc\xf1\xc4\xe8\x0f\xa7\xa7\xd8\xb2Q\x1fI\xc4s\xf2\xc3\x0c\xd5w\xa15\x1c",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b":\xa2<\xc1\xe2\x12\xabs&\xed1!\xf3\xae\xc7{\x01~\x10\xc4\x0f\xf3\x92\\\x8a\x02\xba\x0c\xc1a\xf4\x85",
+                                ],
+                                hash: b"\xc4\xe9\xda\x1a\x8f\xb7\xd0\xed\xd0tG\x02\xeaat\xdc\xa1\x8b\x9c\x0e\xc8_\xcad#\xf2\xc2e\xda\x1b;\x05",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b":\xa2<\xc1\xe2\x12\xabs&\xed1!\xf3\xae\xc7{\x01~\x10\xc4\x0f\xf3\x92\\\x8a\x02\xba\x0c\xc1a\xf4\x85",
+                                    hash: b"k\xb6t\xbd8\xa3c\xae\xff\xee\x96`q\xa5s\x96\x8d\xa2$S\x88\x81l\x11\xb6\xc8\xa6X\xc6\xc9D\xec",
+                                    persistent: false,
+                                    times_repeated: 0,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [
+                                Peek {
+                                    channel_index: 0,
+                                },
+                            ],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b":\xa2<\xc1\xe2\x12\xabs&\xed1!\xf3\xae\xc7{\x01~\x10\xc4\x0f\xf3\x92\\\x8a\x02\xba\x0c\xc1a\xf4\x85",
+                            ],
+                            hash: b"\xc4\xe9\xda\x1a\x8f\xb7\xd0\xed\xd0tG\x02\xeaat\xdc\xa1\x8b\x9c\x0e\xc8_\xcad#\xf2\xc2e\xda\x1b;\x05",
+                            persistent: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                ],
+                                hash: b"\xf6\xa7\x01=~\x113[o\x19.\xb78\xf7a\xa5n\xea\xdd\x95\xb3\x9a\x81\xe8\xa5\xec\"y\x15\xf2#\xeb",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                    hash: b"\xc8\x8bQ=4\xa0\xc7\xc2\xc1\xdb\x84\x8f\x13\x9a\x01Dl\xde\xf9l\x9cJ\x1cY\xa6\x8b\x07\xdb\xd8\xde\xa73",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                            hash: b"\xc8\x8bQ=4\xa0\xc7\xc2\xc1\xdb\x84\x8f\x13\x9a\x01Dl\xde\xf9l\x9cJ\x1cY\xa6\x8b\x07\xdb\xd8\xde\xa73",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                ],
+                                hash: b"\xd1\x1f?\xed\xab\xd5\"\xbcP\xe5\xbeN\xa0\xaa%\x01\xba7\xfa\x1f\x92\xcfb\x0e=D\xd3t\xf8\xeb\xfa ",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                    hash: b"\xff\xf5\x01\x05z=\xe41v\xb8\x1e\xa7\xa5\x1ed(\xf6\xe5hf\xfe\xc4\x9c&\xa0\x19S\x91Y\t\x02\xb1",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                            hash: b"\xff\xf5\x01\x05z=\xe41v\xb8\x1e\xa7\xa5\x1ed(\xf6\xe5hf\xfe\xc4\x9c&\xa0\x19S\x91Y\t\x02\xb1",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"cgM\xf8\xa3x\xf2\xe9B]\xbc\x94\xa3IO\x85\xc5\xa6\x83\xaf#\xe5*\xc4\xd6\xd4\xa1\x88\x81\xb2\xed\xdd",
+                                ],
+                                hash: b"\xd2+%7\xc1{\x0b&\x9d\xc4\xaeZ\x8e:\x8d\xd9]\xcc\x92\xe3n\x18\x85\xee\r\xff\x01G\xdcu]I",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"cgM\xf8\xa3x\xf2\xe9B]\xbc\x94\xa3IO\x85\xc5\xa6\x83\xaf#\xe5*\xc4\xd6\xd4\xa1\x88\x81\xb2\xed\xdd",
+                                    hash: b"\x9e\x8e\x19J7t\xe5\xcfE>\n\xa2)\xa0\x891\xdf\xd7\xea\xab\xe8\xefQ\xce\x86\xa55\xb9\xaf7$]",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"cgM\xf8\xa3x\xf2\xe9B]\xbc\x94\xa3IO\x85\xc5\xa6\x83\xaf#\xe5*\xc4\xd6\xd4\xa1\x88\x81\xb2\xed\xdd",
+                            ],
+                            hash: b"\xd2+%7\xc1{\x0b&\x9d\xc4\xaeZ\x8e:\x8d\xd9]\xcc\x92\xe3n\x18\x85\xee\r\xff\x01G\xdcu]I",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"=\xf6m\xdaP;${+iT\x1df^:\xc6>Zz\xcc}\xd0=u\x86\x9e\xaa(\xc8B\x08W",
+                            hash: b"A\xbf\xad(\x05\xcda\xe7\xfd\xf1\x87\x13}\r=m2\xb7\x9b\xb4\xb6\xf2\xbf\xf1\x13C\xce{\xeaF,\xfd",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"cgM\xf8\xa3x\xf2\xe9B]\xbc\x94\xa3IO\x85\xc5\xa6\x83\xaf#\xe5*\xc4\xd6\xd4\xa1\x88\x81\xb2\xed\xdd",
+                            hash: b"\x9e\x8e\x19J7t\xe5\xcfE>\n\xa2)\xa0\x891\xdf\xd7\xea\xab\xe8\xefQ\xce\x86\xa55\xb9\xaf7$]",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"=\xf6m\xdaP;${+iT\x1df^:\xc6>Zz\xcc}\xd0=u\x86\x9e\xaa(\xc8B\x08W",
+                                ],
+                                hash: b"\x8c\xd9\xb0\x7f\t\x89\xd1g`\xa7\xf91s\xf2E&\x92\xb9\x85\xd8\x91N\x9e\x12\x07\xd7\xbf9\x84\xe0r\x8a",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"=\xf6m\xdaP;${+iT\x1df^:\xc6>Zz\xcc}\xd0=u\x86\x9e\xaa(\xc8B\x08W",
+                                    hash: b"A\xbf\xad(\x05\xcda\xe7\xfd\xf1\x87\x13}\r=m2\xb7\x9b\xb4\xb6\xf2\xbf\xf1\x13C\xce{\xeaF,\xfd",
+                                    persistent: false,
+                                    times_repeated: 0,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [
+                                Peek {
+                                    channel_index: 0,
+                                },
+                            ],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"=\xf6m\xdaP;${+iT\x1df^:\xc6>Zz\xcc}\xd0=u\x86\x9e\xaa(\xc8B\x08W",
+                            ],
+                            hash: b"\x8c\xd9\xb0\x7f\t\x89\xd1g`\xa7\xf91s\xf2E&\x92\xb9\x85\xd8\x91N\x9e\x12\x07\xd7\xbf9\x84\xe0r\x8a",
+                            persistent: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                ],
+                                hash: b"\xf6\xa7\x01=~\x113[o\x19.\xb78\xf7a\xa5n\xea\xdd\x95\xb3\x9a\x81\xe8\xa5\xec\"y\x15\xf2#\xeb",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                    hash: b"5\x16kQ=|Je\xb3\xb5\xbbt\xa0IL\xc2\xde\xafR\xa8\xa7dh3,\xff\x9b\x1e\x1a8s\xd7",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                            hash: b"5\x16kQ=|Je\xb3\xb5\xbbt\xa0IL\xc2\xde\xafR\xa8\xa7dh3,\xff\x9b\x1e\x1a8s\xd7",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                ],
+                                hash: b"\xd1\x1f?\xed\xab\xd5\"\xbcP\xe5\xbeN\xa0\xaa%\x01\xba7\xfa\x1f\x92\xcfb\x0e=D\xd3t\xf8\xeb\xfa ",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                    hash: b"\xb1Ef\xdbL*<-\x1eZ\xea\xcd\x0fjR<$\x04_\x08\x0b0\t\x9d\x16U2E>(\x80\x94",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                            hash: b"\xb1Ef\xdbL*<-\x1eZ\xea\xcd\x0fjR<$\x04_\x08\x0b0\t\x9d\x16U2E>(\x80\x94",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xfeI\xe8\x01\xa1Z\xfarc\xbe\xa2\xeaz_F\xces>$B\x1f#1\xac\xb2\x0c\x89\x8e\xfe\xc3\x97-",
+                                ],
+                                hash: b"T{\x7f\xbfG/\xc6V\x9a{\x07\xa3\xc2\xc2\xa6\n\xb7\x19q\x84\x12\xadUrD0\xb4w\xa1\xc98\xb4",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xfeI\xe8\x01\xa1Z\xfarc\xbe\xa2\xeaz_F\xces>$B\x1f#1\xac\xb2\x0c\x89\x8e\xfe\xc3\x97-",
+                                    hash: b"5p@\xbd\xab\xdaU\xcfh\xfa\xeaW&'x\xb4\xc1\xb4\xe8\xd0.l\t\xe2\xa8XS\xa8\xf3\xce\xbf\xd2",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\xfeI\xe8\x01\xa1Z\xfarc\xbe\xa2\xeaz_F\xces>$B\x1f#1\xac\xb2\x0c\x89\x8e\xfe\xc3\x97-",
+                            ],
+                            hash: b"T{\x7f\xbfG/\xc6V\x9a{\x07\xa3\xc2\xc2\xa6\n\xb7\x19q\x84\x12\xadUrD0\xb4w\xa1\xc98\xb4",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xe9\0\x9c\x1d\x94\xa8mk\x88!fB>\x82\xbb*)\x18Oy\xe4;\r\x15\xe9,\0\xb6DX\xc0\xc0",
+                            hash: b"\xbe\xc1OI\xb2\x84\xd0\x16\xf3\xe9\x99\x1c\xd80\xb8\xb7\xb5?\x1aS\xcf=\xb99T\xa4\xd6X\xb2M^\xf0",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xfeI\xe8\x01\xa1Z\xfarc\xbe\xa2\xeaz_F\xces>$B\x1f#1\xac\xb2\x0c\x89\x8e\xfe\xc3\x97-",
+                            hash: b"5p@\xbd\xab\xdaU\xcfh\xfa\xeaW&'x\xb4\xc1\xb4\xe8\xd0.l\t\xe2\xa8XS\xa8\xf3\xce\xbf\xd2",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xe9\0\x9c\x1d\x94\xa8mk\x88!fB>\x82\xbb*)\x18Oy\xe4;\r\x15\xe9,\0\xb6DX\xc0\xc0",
+                                ],
+                                hash: b"\xa3\x0c\xce\xc6}\xf2\x16\x9d\x93a\x93y\xb1/Q\xa7\xeb\x0f\xff\xd1\xecJ\xe1/q\x9d\xb5\xdf\xe4\xf0\xc2\x03",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xe9\0\x9c\x1d\x94\xa8mk\x88!fB>\x82\xbb*)\x18Oy\xe4;\r\x15\xe9,\0\xb6DX\xc0\xc0",
+                                    hash: b"\xbe\xc1OI\xb2\x84\xd0\x16\xf3\xe9\x99\x1c\xd80\xb8\xb7\xb5?\x1aS\xcf=\xb99T\xa4\xd6X\xb2M^\xf0",
+                                    persistent: false,
+                                    times_repeated: 0,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [
+                                Peek {
+                                    channel_index: 0,
+                                },
+                            ],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\xe9\0\x9c\x1d\x94\xa8mk\x88!fB>\x82\xbb*)\x18Oy\xe4;\r\x15\xe9,\0\xb6DX\xc0\xc0",
+                            ],
+                            hash: b"\xa3\x0c\xce\xc6}\xf2\x16\x9d\x93a\x93y\xb1/Q\xa7\xeb\x0f\xff\xd1\xecJ\xe1/q\x9d\xb5\xdf\xe4\xf0\xc2\x03",
+                            persistent: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                ],
+                                hash: b"\xf6\xa7\x01=~\x113[o\x19.\xb78\xf7a\xa5n\xea\xdd\x95\xb3\x9a\x81\xe8\xa5\xec\"y\x15\xf2#\xeb",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                    hash: b"\xe0\xa3\r\xeaC\xdf\x10\xb9\xa5\xcf\xe7\xef\xa2\xe2I\xa7\xa5\xf6g\xa6\xed\x87\xbc0O\x19\xd7/\x8d\xf3\xc3\x1f",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                            hash: b"\xe0\xa3\r\xeaC\xdf\x10\xb9\xa5\xcf\xe7\xef\xa2\xe2I\xa7\xa5\xf6g\xa6\xed\x87\xbc0O\x19\xd7/\x8d\xf3\xc3\x1f",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                ],
+                                hash: b"\xd1\x1f?\xed\xab\xd5\"\xbcP\xe5\xbeN\xa0\xaa%\x01\xba7\xfa\x1f\x92\xcfb\x0e=D\xd3t\xf8\xeb\xfa ",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                    hash: b"\xec\x86WY\x12\xc69.\xa1&@k\xebo@\x99\xbd\xddL\x0b\x1e\xa2\xfc\xfaD(\xa3)\xda\xf6j\xcb",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                            hash: b"\xec\x86WY\x12\xc69.\xa1&@k\xebo@\x99\xbd\xddL\x0b\x1e\xa2\xfc\xfaD(\xa3)\xda\xf6j\xcb",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xe6\x18`\xc4\xfe\x15\xdc\xe8\x8cy\x88\xcdC\xa6\xd1f\x05\x90O\x9e;\xfbk\x9c\xf9x\xa7\xe4\xeck\x07m",
+                                ],
+                                hash: b"p\xe2\xa4\x97\xc5\xab\xed\xf4\x86\x152\x1b\"US\xd1\x89\xfd\x14\xd5\"7\xe0-\xe4\x81\xe2\xa1\x85v\xfe\x11",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xe6\x18`\xc4\xfe\x15\xdc\xe8\x8cy\x88\xcdC\xa6\xd1f\x05\x90O\x9e;\xfbk\x9c\xf9x\xa7\xe4\xeck\x07m",
+                                    hash: b"\x8b\xf0\xcfK\x85\xd7\xe9\xa9Cn]\xc8\x1b\xfa\xe0\x13nP\xf76\x17\xe2\xb5\xf4 \xf1\x19\x8fP\xeb}\xe4",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\xe6\x18`\xc4\xfe\x15\xdc\xe8\x8cy\x88\xcdC\xa6\xd1f\x05\x90O\x9e;\xfbk\x9c\xf9x\xa7\xe4\xeck\x07m",
+                            ],
+                            hash: b"p\xe2\xa4\x97\xc5\xab\xed\xf4\x86\x152\x1b\"US\xd1\x89\xfd\x14\xd5\"7\xe0-\xe4\x81\xe2\xa1\x85v\xfe\x11",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"$\x86\xdbm'\xb7\xcc)\x97\x07*\xb4\xdb:\xf4\xf9;B?X\xbd7\x860z\x81M\xe0`k\x15\0",
+                            hash: b"\xedP\x19:\xe8\xe9,\x9d\re\xa9\xddy\xe6\xefd\xe99\xe9\xd9\x87\xd0t\x96-\x1e\xfaC,\xca@d",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xe6\x18`\xc4\xfe\x15\xdc\xe8\x8cy\x88\xcdC\xa6\xd1f\x05\x90O\x9e;\xfbk\x9c\xf9x\xa7\xe4\xeck\x07m",
+                            hash: b"\x8b\xf0\xcfK\x85\xd7\xe9\xa9Cn]\xc8\x1b\xfa\xe0\x13nP\xf76\x17\xe2\xb5\xf4 \xf1\x19\x8fP\xeb}\xe4",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"$\x86\xdbm'\xb7\xcc)\x97\x07*\xb4\xdb:\xf4\xf9;B?X\xbd7\x860z\x81M\xe0`k\x15\0",
+                                ],
+                                hash: b"\xdai\xd4\xda?Z\xe85\xc5Fs(\ta\x8e\xf6-5\xf2\xa3I\x06\xa1\xd0\x06D\xac=\xa5\x8fU\x8a",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"$\x86\xdbm'\xb7\xcc)\x97\x07*\xb4\xdb:\xf4\xf9;B?X\xbd7\x860z\x81M\xe0`k\x15\0",
+                                    hash: b"\xedP\x19:\xe8\xe9,\x9d\re\xa9\xddy\xe6\xefd\xe99\xe9\xd9\x87\xd0t\x96-\x1e\xfaC,\xca@d",
+                                    persistent: false,
+                                    times_repeated: 0,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [
+                                Peek {
+                                    channel_index: 0,
+                                },
+                            ],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"$\x86\xdbm'\xb7\xcc)\x97\x07*\xb4\xdb:\xf4\xf9;B?X\xbd7\x860z\x81M\xe0`k\x15\0",
+                            ],
+                            hash: b"\xdai\xd4\xda?Z\xe85\xc5Fs(\ta\x8e\xf6-5\xf2\xa3I\x06\xa1\xd0\x06D\xac=\xa5\x8fU\x8a",
+                            persistent: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                ],
+                                hash: b"\xf6\xa7\x01=~\x113[o\x19.\xb78\xf7a\xa5n\xea\xdd\x95\xb3\x9a\x81\xe8\xa5\xec\"y\x15\xf2#\xeb",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                    hash: b"Lh\xbc\xab?\xd2\xe1(\x9e!n\x05\x84L'\xec\xd9Qb\x0c\xbaex\xed\xa8h\x8dw%\x01]\xc2",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                            hash: b"Lh\xbc\xab?\xd2\xe1(\x9e!n\x05\x84L'\xec\xd9Qb\x0c\xbaex\xed\xa8h\x8dw%\x01]\xc2",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                ],
+                                hash: b"\xd1\x1f?\xed\xab\xd5\"\xbcP\xe5\xbeN\xa0\xaa%\x01\xba7\xfa\x1f\x92\xcfb\x0e=D\xd3t\xf8\xeb\xfa ",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                    hash: b"<v\xd6%#\xd3\xeb\xdbV(\x15G5\x8e\xda\xf0v\xa4xm!\x8b\xf9z)[\xf4\xe0\x1a\xacXJ",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                            hash: b"<v\xd6%#\xd3\xeb\xdbV(\x15G5\x8e\xda\xf0v\xa4xm!\x8b\xf9z)[\xf4\xe0\x1a\xacXJ",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xd7\x17\xbd\xa2}\xfb%\x86$\xc5\xbe\xbf\x85r]\x81\xb4@\x07\x99\x8d\xebb!\xca\xfaR\xa9\xdc3 !",
+                                ],
+                                hash: b"\x84\x1fl\xda\x01\xcb\xc3\x17]\n\x1a\x96<&Lq7~\\%H\x8b\x88\x9e\xfc\t\xdb\x12\x88\xf8\xf6\xd1",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xd7\x17\xbd\xa2}\xfb%\x86$\xc5\xbe\xbf\x85r]\x81\xb4@\x07\x99\x8d\xebb!\xca\xfaR\xa9\xdc3 !",
+                                    hash: b"y\xb3?\xb6\x06\xdb\xda\xfa\x91#\n\x08\x93\xc3\x03\xb3\x12\xb2\x97V\xcb\x0fP\x86X\xf2)\xd4P\xb7\xa6\xac",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\xd7\x17\xbd\xa2}\xfb%\x86$\xc5\xbe\xbf\x85r]\x81\xb4@\x07\x99\x8d\xebb!\xca\xfaR\xa9\xdc3 !",
+                            ],
+                            hash: b"\x84\x1fl\xda\x01\xcb\xc3\x17]\n\x1a\x96<&Lq7~\\%H\x8b\x88\x9e\xfc\t\xdb\x12\x88\xf8\xf6\xd1",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"D&\xad\xd0\x7f\xfa\x1b\xf1Z\x12,\xd8\xa9\x01\xda\x10;\xce\xcc\xaa\xfaX\xad\xe7\n&\x94g\x11\x7f\x1c\xb0",
+                            hash: b"\xb9\xc1\xe4vU:\x8b\xe9,*u\x04\xd16O\x1b\xa0\xe3}7\xe5\x0c\xe2\xb5q\x15X\x10\xe1\x83\xe6\xc2",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xd7\x17\xbd\xa2}\xfb%\x86$\xc5\xbe\xbf\x85r]\x81\xb4@\x07\x99\x8d\xebb!\xca\xfaR\xa9\xdc3 !",
+                            hash: b"y\xb3?\xb6\x06\xdb\xda\xfa\x91#\n\x08\x93\xc3\x03\xb3\x12\xb2\x97V\xcb\x0fP\x86X\xf2)\xd4P\xb7\xa6\xac",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"D&\xad\xd0\x7f\xfa\x1b\xf1Z\x12,\xd8\xa9\x01\xda\x10;\xce\xcc\xaa\xfaX\xad\xe7\n&\x94g\x11\x7f\x1c\xb0",
+                                ],
+                                hash: b"K\xefKm\x80\x96&J\xf2\n\xb6\xa8$W,\xc6\x18\x8cs\x1f|\xf3\0\xe2\x8d\xf2\xcb\xf7\xaa#N\xe4",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"D&\xad\xd0\x7f\xfa\x1b\xf1Z\x12,\xd8\xa9\x01\xda\x10;\xce\xcc\xaa\xfaX\xad\xe7\n&\x94g\x11\x7f\x1c\xb0",
+                                    hash: b"\xb9\xc1\xe4vU:\x8b\xe9,*u\x04\xd16O\x1b\xa0\xe3}7\xe5\x0c\xe2\xb5q\x15X\x10\xe1\x83\xe6\xc2",
+                                    persistent: false,
+                                    times_repeated: 0,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [
+                                Peek {
+                                    channel_index: 0,
+                                },
+                            ],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"D&\xad\xd0\x7f\xfa\x1b\xf1Z\x12,\xd8\xa9\x01\xda\x10;\xce\xcc\xaa\xfaX\xad\xe7\n&\x94g\x11\x7f\x1c\xb0",
+                            ],
+                            hash: b"K\xefKm\x80\x96&J\xf2\n\xb6\xa8$W,\xc6\x18\x8cs\x1f|\xf3\0\xe2\x8d\xf2\xcb\xf7\xaa#N\xe4",
+                            persistent: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                ],
+                                hash: b"\xf6\xa7\x01=~\x113[o\x19.\xb78\xf7a\xa5n\xea\xdd\x95\xb3\x9a\x81\xe8\xa5\xec\"y\x15\xf2#\xeb",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                    hash: b"|r\xf3_eZ\x9f\xc4)\xe7\\\xa0\xd6mxV\xb2\xa5\x02<\x99\x95N\r;\xcc\ni\xd7!jd",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                            hash: b"|r\xf3_eZ\x9f\xc4)\xe7\\\xa0\xd6mxV\xb2\xa5\x02<\x99\x95N\r;\xcc\ni\xd7!jd",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                ],
+                                hash: b"\xd1\x1f?\xed\xab\xd5\"\xbcP\xe5\xbeN\xa0\xaa%\x01\xba7\xfa\x1f\x92\xcfb\x0e=D\xd3t\xf8\xeb\xfa ",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                    hash: b"\xf4\xa5\xa0uk\xcf\xebl\xc2\x8a\xaf\x04N\xe4\xa2\x90\x10r\xe6_\x06?!:\xab\xab\x95\xbe;6\x0e\x9c",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                            hash: b"\xf4\xa5\xa0uk\xcf\xebl\xc2\x8a\xaf\x04N\xe4\xa2\x90\x10r\xe6_\x06?!:\xab\xab\x95\xbe;6\x0e\x9c",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"l\x94\n\xad\xb9\xf8\xe1r\xec\xc6\xe7\xa0\x95\xab?\xf1\x9f3\x8c\xddq4\\\xbbDV\xa6\x16\xd0%\x8f\xfa",
+                                ],
+                                hash: b"\xa0\x89\xc8\xdeGBs\xd6\xb0\xcbo\x1e\xaa\x1d\xaf\x04\xde\xc1\xba}q\x1e\xe6\x86\xb7s\xbd(\x88\xfd\x9ei",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"l\x94\n\xad\xb9\xf8\xe1r\xec\xc6\xe7\xa0\x95\xab?\xf1\x9f3\x8c\xddq4\\\xbbDV\xa6\x16\xd0%\x8f\xfa",
+                                    hash: b"\xd1\xcbK\xa6\xc9\xf2^8\"\x8a[\x98&w\xa8s\xb8\xa3WX1\xdbbd\nD \x9afe6\xb8",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"l\x94\n\xad\xb9\xf8\xe1r\xec\xc6\xe7\xa0\x95\xab?\xf1\x9f3\x8c\xddq4\\\xbbDV\xa6\x16\xd0%\x8f\xfa",
+                            ],
+                            hash: b"\xa0\x89\xc8\xdeGBs\xd6\xb0\xcbo\x1e\xaa\x1d\xaf\x04\xde\xc1\xba}q\x1e\xe6\x86\xb7s\xbd(\x88\xfd\x9ei",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"*\xd4s\xf1\xdenr'\x83\x07\x1ecW\xe5\xf2-\x94\xcf\x1c6JG\0\xc9\x0c\x0f\xa5u\xe5/8\\",
+                            hash: b"`\x8d\x03\x14\xf4u!\xd8K\xb5m\x14e\xad\xaa\xdc2y{\x99[\xf9\xcb\x9c\xd5\x8cu\x12J\x10i\xeb",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"l\x94\n\xad\xb9\xf8\xe1r\xec\xc6\xe7\xa0\x95\xab?\xf1\x9f3\x8c\xddq4\\\xbbDV\xa6\x16\xd0%\x8f\xfa",
+                            hash: b"\xd1\xcbK\xa6\xc9\xf2^8\"\x8a[\x98&w\xa8s\xb8\xa3WX1\xdbbd\nD \x9afe6\xb8",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"*\xd4s\xf1\xdenr'\x83\x07\x1ecW\xe5\xf2-\x94\xcf\x1c6JG\0\xc9\x0c\x0f\xa5u\xe5/8\\",
+                                ],
+                                hash: b"\x12\x1d\xc9+\x9b\xf3\x0f\xde>5$\x11\x91\xb7\xca\xe6\xe7\xebb$\x05\"\xd4E\0\x82\\} 1\xd2\x8a",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"*\xd4s\xf1\xdenr'\x83\x07\x1ecW\xe5\xf2-\x94\xcf\x1c6JG\0\xc9\x0c\x0f\xa5u\xe5/8\\",
+                                    hash: b"`\x8d\x03\x14\xf4u!\xd8K\xb5m\x14e\xad\xaa\xdc2y{\x99[\xf9\xcb\x9c\xd5\x8cu\x12J\x10i\xeb",
+                                    persistent: false,
+                                    times_repeated: 0,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [
+                                Peek {
+                                    channel_index: 0,
+                                },
+                            ],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"*\xd4s\xf1\xdenr'\x83\x07\x1ecW\xe5\xf2-\x94\xcf\x1c6JG\0\xc9\x0c\x0f\xa5u\xe5/8\\",
+                            ],
+                            hash: b"\x12\x1d\xc9+\x9b\xf3\x0f\xde>5$\x11\x91\xb7\xca\xe6\xe7\xebb$\x05\"\xd4E\0\x82\\} 1\xd2\x8a",
+                            persistent: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                ],
+                                hash: b"\xf6\xa7\x01=~\x113[o\x19.\xb78\xf7a\xa5n\xea\xdd\x95\xb3\x9a\x81\xe8\xa5\xec\"y\x15\xf2#\xeb",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                                    hash: b"\x84x\"\xcf\xfe4\xdeGY[\x12\x9cv\x16X\xb5\x80h\xbc\xbaO\x1d\xce\xad\x0bc\xd1O\xc7\x19\xb7>",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xfb\xf7\xec\xdb\x07\xdda\0\xf4l\xb4w@\x1d\xf4\x19]4\xb3\r\x8e\xff=F\x07\xaa1\xeb2K\xfb\x1c",
+                            hash: b"\x84x\"\xcf\xfe4\xdeGY[\x12\x9cv\x16X\xb5\x80h\xbc\xbaO\x1d\xce\xad\x0bc\xd1O\xc7\x19\xb7>",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                ],
+                                hash: b"\xd1\x1f?\xed\xab\xd5\"\xbcP\xe5\xbeN\xa0\xaa%\x01\xba7\xfa\x1f\x92\xcfb\x0e=D\xd3t\xf8\xeb\xfa ",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                                    hash: b"3\x88\xe8\xa0gk\x13&F\xa4\xebwp\xde\x9e\xb1\xdf4Xd\xae\xf7Y\xb2`\xc9\xe2\x8c\x08\xe5\x16,",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"0\x17:\x96\x184\xd2\xa7\x9b\xd9<\x8eV\x9f\x80\xd2\xbb;U\xd8Z\xb0\x8d\xaa\xae5 \x0f\xb0\x12\xab9",
+                            hash: b"3\x88\xe8\xa0gk\x13&F\xa4\xebwp\xde\x9e\xb1\xdf4Xd\xae\xf7Y\xb2`\xc9\xe2\x8c\x08\xe5\x16,",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x9c\x8f\xe1\xf6N\x9e\xa0\xe39T\x89\x061],\xa8\xbf\xad\x9f\xb7\xb0\xfbShb\xf0i\xbc\x15\xc3=\xf9",
+                                ],
+                                hash: b",\xb1\xd1\xa0\xfe\xaa\xd3\xc9\x0f\x80\xe1z\xa9\x8dY<~\xf4\xe0Q\xfd\xfa\x9a[s\xae \x12\xa8&\xa4`",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x9c\x8f\xe1\xf6N\x9e\xa0\xe39T\x89\x061],\xa8\xbf\xad\x9f\xb7\xb0\xfbShb\xf0i\xbc\x15\xc3=\xf9",
+                                    hash: b"\x88\xd0\xc7\x98\xbb=\x05*\0/\xd8\x0b\xfb\xd2\xab\xcf ,\x04(\x7f\xdb\xaf\xfcUs\0U\xef\xf5\xb7\xa2",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\x9c\x8f\xe1\xf6N\x9e\xa0\xe39T\x89\x061],\xa8\xbf\xad\x9f\xb7\xb0\xfbShb\xf0i\xbc\x15\xc3=\xf9",
+                            ],
+                            hash: b",\xb1\xd1\xa0\xfe\xaa\xd3\xc9\x0f\x80\xe1z\xa9\x8dY<~\xf4\xe0Q\xfd\xfa\x9a[s\xae \x12\xa8&\xa4`",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x9c\x8f\xe1\xf6N\x9e\xa0\xe39T\x89\x061],\xa8\xbf\xad\x9f\xb7\xb0\xfbShb\xf0i\xbc\x15\xc3=\xf9",
+                            hash: b"\x88\xd0\xc7\x98\xbb=\x05*\0/\xd8\x0b\xfb\xd2\xab\xcf ,\x04(\x7f\xdb\xaf\xfcUs\0U\xef\xf5\xb7\xa2",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                                ],
+                                hash: b"\x85p\xeb\xc9mV/\x01\xbe\xe5\xe2n\xb98\xa5#L\x9dw<K\xad\xa4\x96\x9c|\x9f\x96\xa3~\xaf0",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                                    hash: b"\xf2$\x85\xe9\x1f7\x1b\xbf\r\xd4J\xed\xcdG\xfb\x93\xb7\xff\x91*\x91\x19`\xa4\x80\x9b3Vq\xf3/]",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                            hash: b"\xf2$\x85\xe9\x1f7\x1b\xbf\r\xd4J\xed\xcdG\xfb\x93\xb7\xff\x91*\x91\x19`\xa4\x80\x9b3Vq\xf3/]",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                                ],
+                                hash: b"\x85p\xeb\xc9mV/\x01\xbe\xe5\xe2n\xb98\xa5#L\x9dw<K\xad\xa4\x96\x9c|\x9f\x96\xa3~\xaf0",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                                    hash: b"\xa9\x14\x16\xddO~\xc0\x18\xcc\xb3\xbbF\x1doe_Q\xa4F\x90=\xe0fW\xae\x01\\\x88\xa0\xc4\xad+",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                            hash: b"\xa9\x14\x16\xddO~\xc0\x18\xcc\xb3\xbbF\x1doe_Q\xa4F\x90=\xe0fW\xae\x01\\\x88\xa0\xc4\xad+",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                                ],
+                                hash: b"\x85p\xeb\xc9mV/\x01\xbe\xe5\xe2n\xb98\xa5#L\x9dw<K\xad\xa4\x96\x9c|\x9f\x96\xa3~\xaf0",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                                    hash: b"\xea6\n\x01\x90\x10*\x1d\x12\xbbj \xb8|\xf9\x8e\xdd\x95v\xe3\xeeP4\x0c\x82\x1b\xcdmFfGh",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                            hash: b"\xea6\n\x01\x90\x10*\x1d\x12\xbbj \xb8|\xf9\x8e\xdd\x95v\xe3\xeeP4\x0c\x82\x1b\xcdmFfGh",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                                ],
+                                hash: b"\x85p\xeb\xc9mV/\x01\xbe\xe5\xe2n\xb98\xa5#L\x9dw<K\xad\xa4\x96\x9c|\x9f\x96\xa3~\xaf0",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                                    hash: b"?\x1d\xaf\x05WJ\xab\x14\xf8o\x8d@\xb7@\xcc\xfd\xa5\xf2'\x89\xbd\x04d\x1eJ\xf2q\x13r\xcaGN",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                            hash: b"?\x1d\xaf\x05WJ\xab\x14\xf8o\x8d@\xb7@\xcc\xfd\xa5\xf2'\x89\xbd\x04d\x1eJ\xf2q\x13r\xcaGN",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                                ],
+                                hash: b"\x85p\xeb\xc9mV/\x01\xbe\xe5\xe2n\xb98\xa5#L\x9dw<K\xad\xa4\x96\x9c|\x9f\x96\xa3~\xaf0",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                                    hash: b"t\x18\xa6\xaf\xdcz{\xb3\x08y\xd8\xa4\xd9nlk\xd0\xe3>\xaf\xd1+\xbd\\\xe8P\xa1\x82\x11\xf8\x99{",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x9aT<2\xd3\xf2\x1d0F\xa08mXk\xe5\xc4=\x92$>n\xfa<\xfe\xf1\xd8?&\xe1f \x9e",
+                            hash: b"t\x18\xa6\xaf\xdcz{\xb3\x08y\xd8\xa4\xd9nlk\xd0\xe3>\xaf\xd1+\xbd\\\xe8P\xa1\x82\x11\xf8\x99{",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"5\xe6:H\x9b\x18\xf7\x1e\xeb\xbb\xbd\x8b2\x19\x87\x11/SXA\xfc\x1e\xc56\xaa\xa6\xe0\xc3U\xea\xabf",
+                                ],
+                                hash: b"\x81,\xf6\x81=\xc3nr\x91\xc7b\x98\x9f\x99\x15)\x94\xb9\x17\x15\x82`#\xe8\x0c\xd9\xc6\x89\xbe\xc2\"J",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"5\xe6:H\x9b\x18\xf7\x1e\xeb\xbb\xbd\x8b2\x19\x87\x11/SXA\xfc\x1e\xc56\xaa\xa6\xe0\xc3U\xea\xabf",
+                                    hash: b"M\xc9\xec_\x08\xfc\x81H\xbd\x8f\xff\xa5\x10\x96\"\x03\x8a/\xc8\x12\xb2[\xbb\x1c\xe2I\x04K\x80\xa0j\xb6",
+                                    persistent: true,
+                                    times_repeated: 0,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [
+                                Peek {
+                                    channel_index: 0,
+                                },
+                            ],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"5\xe6:H\x9b\x18\xf7\x1e\xeb\xbb\xbd\x8b2\x19\x87\x11/SXA\xfc\x1e\xc56\xaa\xa6\xe0\xc3U\xea\xabf",
+                            ],
+                            hash: b"\x81,\xf6\x81=\xc3nr\x91\xc7b\x98\x9f\x99\x15)\x94\xb9\x17\x15\x82`#\xe8\x0c\xd9\xc6\x89\xbe\xc2\"J",
+                            persistent: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x19.\xc8\xc7H\xc45rA\xf3\x9b\xeeb\xe3\xb7\xff\x9c^}\xe0\x9b\xe9h\x99\x10\xce>\xda)\xa51\n",
+                                ],
+                                hash: b"cR\xec\xfc\xf5\xfe\xabh\xb3\x0f\xa6P\xfdm\xc1C\xd2J\xffU\x11^\x15C\x93>#k\xd2\xe9n\x1f",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x19.\xc8\xc7H\xc45rA\xf3\x9b\xeeb\xe3\xb7\xff\x9c^}\xe0\x9b\xe9h\x99\x10\xce>\xda)\xa51\n",
+                                    hash: b"\xe8x\xa2=\xa9\xc4\xba\x95\xb8\x8f/A\xe0h}\x90ib\x94su\x05x\x95\x92\x8f;\xf7|\xdfL)",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\x19.\xc8\xc7H\xc45rA\xf3\x9b\xeeb\xe3\xb7\xff\x9c^}\xe0\x9b\xe9h\x99\x10\xce>\xda)\xa51\n",
+                            ],
+                            hash: b"cR\xec\xfc\xf5\xfe\xabh\xb3\x0f\xa6P\xfdm\xc1C\xd2J\xffU\x11^\x15C\x93>#k\xd2\xe9n\x1f",
+                            persistent: false,
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x19.\xc8\xc7H\xc45rA\xf3\x9b\xeeb\xe3\xb7\xff\x9c^}\xe0\x9b\xe9h\x99\x10\xce>\xda)\xa51\n",
+                            hash: b"\xe8x\xa2=\xa9\xc4\xba\x95\xb8\x8f/A\xe0h}\x90ib\x94su\x05x\x95\x92\x8f;\xf7|\xdfL)",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\x08\xf1\xee\xe5><\xac\xee\xf2F\xbc\xd7\x89\x89H\x07\xe3\xb2\xcf\x82i\xf9\x10G\xcc\xea\xf7\xbb,:\"\x13",
+                                ],
+                                hash: b"\x94\x99\xbd\xcbEN\xd4t\xc4y*\xf9\xfd_\xb39\xfeZN\xb0\xadKl\xa3d\xeb\x9bz\xf3.\xc0\x12",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\x08\xf1\xee\xe5><\xac\xee\xf2F\xbc\xd7\x89\x89H\x07\xe3\xb2\xcf\x82i\xf9\x10G\xcc\xea\xf7\xbb,:\"\x13",
+                                    hash: b"\xe8\x94N`\x98\xa7\xea\xfe\x84\xb0\xcc\x0f/\"\x9a\x8f\xd9S\xe2#\x94\x17-\x1cY\xf68\x80\xbc\xa7l\xa4",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\x08\xf1\xee\xe5><\xac\xee\xf2F\xbc\xd7\x89\x89H\x07\xe3\xb2\xcf\x82i\xf9\x10G\xcc\xea\xf7\xbb,:\"\x13",
+                            hash: b"\xe8\x94N`\x98\xa7\xea\xfe\x84\xb0\xcc\x0f/\"\x9a\x8f\xd9S\xe2#\x94\x17-\x1cY\xf68\x80\xbc\xa7l\xa4",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"[0\xeex{X\x18\xe8\xe8w\xca'N\xe4t?\x08\x81\x84$\xcc6\x9f\x92\xb9fz\xdb\xc3\\3+",
+                                ],
+                                hash: b"\xfa\xb3\x9e\xc4\xc6\xb9\xa8\xf5LV\x04@\"\xdc\xff\x83L\xb7Y\xcb\xe8\x83\xa6@\xb3\x90[.\x90B+\xda",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"[0\xeex{X\x18\xe8\xe8w\xca'N\xe4t?\x08\x81\x84$\xcc6\x9f\x92\xb9fz\xdb\xc3\\3+",
+                                    hash: b",\x16\\\x08\x98\xb8\xb6z\xc52\x9b.~\xf6}p\xa0dC\xc5\xcbv'\0w\xcf\x91I\xb77\\\x93",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"[0\xeex{X\x18\xe8\xe8w\xca'N\xe4t?\x08\x81\x84$\xcc6\x9f\x92\xb9fz\xdb\xc3\\3+",
+                            hash: b",\x16\\\x08\x98\xb8\xb6z\xc52\x9b.~\xf6}p\xa0dC\xc5\xcbv'\0w\xcf\x91I\xb77\\\x93",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xb8Z^B@\xff\xf8(\x13\x86 \xb54u\xec\xb8\xe4K\xf8KN\x9dP\x9f\xc6P\xaf\xe1;\x0b\x91\x16",
+                                ],
+                                hash: b"\x04\xf3\xae\xf1\xad\"\xa4\xb5\xd0\xbf\xd6K\x14\x96\x01_t,\x85V\xc1o\xba\x97\xd3\x10w\xd1\xc2q%\x86",
+                                persistent: false,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xb8Z^B@\xff\xf8(\x13\x86 \xb54u\xec\xb8\xe4K\xf8KN\x9dP\x9f\xc6P\xaf\xe1;\x0b\x91\x16",
+                                    hash: b"8\xc2\x89,\xac\xf0\xd4\\Qf\xa7?\x1d\xbc^zl^-\x81\t\x9f3N\xda\xddS\xc5\xb7hV\xbe",
+                                    persistent: false,
+                                    times_repeated: 0,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [
+                                Peek {
+                                    channel_index: 0,
+                                },
+                            ],
+                        },
+                    ),
+                    Consume(
+                        ConsumeEvent {
+                            channels_hashes: [
+                                b"\xb8Z^B@\xff\xf8(\x13\x86 \xb54u\xec\xb8\xe4K\xf8KN\x9dP\x9f\xc6P\xaf\xe1;\x0b\x91\x16",
+                            ],
+                            hash: b"\x04\xf3\xae\xf1\xad\"\xa4\xb5\xd0\xbf\xd6K\x14\x96\x01_t,\x85V\xc1o\xba\x97\xd3\x10w\xd1\xc2q%\x86",
+                            persistent: false,
+                        },
+                    ),
+                    Comm(
+                        CommEvent {
+                            consume: ConsumeEvent {
+                                channels_hashes: [
+                                    b"\xbc\x82\xac\xf4\xf8'\xb2\xf0\xda\x90\xbc\xffD\x1a\xcb>/l\x87\xdb\xa5\xc4Z)\xaa\x8b\xe6\xf3-:\xb2\xd7",
+                                ],
+                                hash: b":\r\x8b\xf0\x1b\xe5.\rK\xbf\x15\xf2\0F\xc9\x82gt\xdf\xad\xea\x15\x14\x1e+UQ\xe6\x17G:e",
+                                persistent: true,
+                            },
+                            produces: [
+                                ProduceEvent {
+                                    channels_hash: b"\xbc\x82\xac\xf4\xf8'\xb2\xf0\xda\x90\xbc\xffD\x1a\xcb>/l\x87\xdb\xa5\xc4Z)\xaa\x8b\xe6\xf3-:\xb2\xd7",
+                                    hash: b"\x9dUM\xa1\xe8\x94G\x8f\xee\xec\xa1\xf6{\xf0\x1a\xe5\xb2t-S\x17x\t\xd8\xfc\xf3\x0e\xd7\x98\xec\x8at",
+                                    persistent: false,
+                                    times_repeated: 1,
+                                    is_deterministic: true,
+                                    output_value: [],
+                                    failed: false,
+                                },
+                            ],
+                            peeks: [],
+                        },
+                    ),
+                    Produce(
+                        ProduceEvent {
+                            channels_hash: b"\xbc\x82\xac\xf4\xf8'\xb2\xf0\xda\x90\xbc\xffD\x1a\xcb>/l\x87\xdb\xa5\xc4Z)\xaa\x8b\xe6\xf3-:\xb2\xd7",
+                            hash: b"\x9dUM\xa1\xe8\x94G\x8f\xee\xec\xa1\xf6{\xf0\x1a\xe5\xb2t-S\x17x\t\xd8\xfc\xf3\x0e\xd7\x98\xec\x8at",
+                            persistent: false,
+                            times_repeated: 0,
+                            is_deterministic: true,
+                            output_value: [],
+                            failed: false,
+                        },
+                    ),
+                ],
+                system_deploy: CloseBlockSystemDeployData,
+            },
+        ],
+        extra_bytes: b"",
+    },
+    justifications: [
+        Justification {
+            validator: b"\x04\xff\xc0\x16W\x9ah\x05\re]U\xdfN\t\xf0F\x05\x16EC\xe2W\xc8\xe6\xdf\x106\x1e`h\xa53e\x88\xe9\xb3U\xea\x85\x9cZ\xb4(Z^\xf0\xef\xdfb\xbc(\xb8\x03 \xce\x99\xe2k\xb1`{:\xd9=",
+            latest_block_hash: b"\x8a\0\x04\xdc\x99\xc6\x9c\x80ME\x08\x82\xa7\x1bK)d\xde>@1\x96\x8eX\x02\x91\x9b\xd8\x8a\xdd\0\xc7",
+        },
+    ],
+    sender: b"\x04\xff\xc0\x16W\x9ah\x05\re]U\xdfN\t\xf0F\x05\x16EC\xe2W\xc8\xe6\xdf\x106\x1e`h\xa53e\x88\xe9\xb3U\xea\x85\x9cZ\xb4(Z^\xf0\xef\xdfb\xbc(\xb8\x03 \xce\x99\xe2k\xb1`{:\xd9=",
+    seq_num: 529,
+    sig: b"0E\x02!\0\xc0\x921\xdc\x0f\xdb\xc8s{l\x1d\x1c9)\xc0b\x93X7\x18\xcd\xf2\x8b\xe0IP#\xf6\x89\xe9\x8c\xdf\x02 \x06lW8a\xb4\xab\x12{\xc1\xa8\xb2\xe3\x1cM\xa9j\xba\x9e\\y\xa2\x82\xd4\x91\xc3\xca\x9dua/%",
+    sig_algorithm: "secp256k1",
+    shard_id: "root",
+    extra_bytes: b"",
+}
